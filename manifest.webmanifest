@@ -1,0 +1,19 @@
+{
+  "name": "Life RPG · 人生游戏化管理系统",
+  "short_name": "Life RPG",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e0e1b",
+  "theme_color": "#111020",
+  "description": "个人游戏化人生管理系统",
+  "icons": [
+    {
+      "src": "./icons/life-rpg.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
